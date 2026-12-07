@@ -60,8 +60,6 @@ Si decides exportar o compartir un archivo con otra persona, aplicación o servi
 
 La instalación y actualización de la aplicación, así como el funcionamiento de la plataforma móvil, pueden implicar el tratamiento independiente de información técnica por parte de la tienda de aplicaciones o del proveedor del dispositivo, de acuerdo con sus propias políticas de privacidad. Esta Política no regula esos servicios independientes.
 
-El sitio de privacidad y asistencia está alojado en GitHub Pages. GitHub registra las direcciones IP de los visitantes por motivos de seguridad; consulta la [Declaración de privacidad de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-
 ### 6. Exportación y eliminación de información
 
 HUSH te permite exportar a un archivo los registros de episodios finalizados para uso personal. Tú decides si quieres guardarlo o compartirlo, y dónde hacerlo.
@@ -70,7 +68,7 @@ En la sección de gestión de datos puedes eliminar el historial de episodios fi
 
 Al desinstalar la aplicación del dispositivo, normalmente también se eliminan sus datos locales. Sin embargo, los archivos exportados anteriormente y las copias de seguridad del dispositivo pueden conservarse fuera de la aplicación y deben gestionarse mediante los controles del dispositivo o servicio correspondiente.
 
-Los registros de episodios se conservan localmente hasta que los eliminas. Las copias locales de recuperación creadas para actualizar o recuperar la base de datos pueden conservar temporalmente registros anteriores hasta que la aplicación verifique la base de datos y pueda eliminar esas copias de forma segura. Las confirmaciones técnicas de órdenes del Watch y el estado en caché se guardan por separado y pueden permanecer tras eliminar los episodios. Eliminar el diario no borra necesariamente esos registros técnicos, los archivos exportados ni las copias de seguridad del dispositivo.
+Otros datos de la aplicación almacenados localmente pueden permanecer después de eliminar los episodios.
 
 ### 7. Seguridad de la información
 

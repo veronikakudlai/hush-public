@@ -60,8 +60,6 @@ Nếu bạn chọn xuất hoặc chia sẻ tệp với người khác, ứng d�
 
 Việc cài đặt, cập nhật Ứng dụng và vận hành nền tảng di động có thể liên quan đến thông tin kỹ thuật do cửa hàng ứng dụng hoặc nhà cung cấp thiết bị của bạn xử lý độc lập theo các điều khoản riêng về quyền riêng tư của họ. Chính sách này không điều chỉnh các dịch vụ độc lập đó.
 
-Trang web về quyền riêng tư và hỗ trợ được lưu trữ trên GitHub Pages. GitHub ghi lại địa chỉ IP của khách truy cập vì mục đích bảo mật; xem [Tuyên bố quyền riêng tư của GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-
 ### 6. Xuất và xóa thông tin của bạn
 
 HUSH cho phép bạn xuất các bản ghi về những đợt đau đã kết thúc thành tệp để sử dụng cho mục đích cá nhân. Bạn quyết định có lưu hoặc chia sẻ tệp hay không và lưu hoặc chia sẻ ở đâu.
@@ -70,7 +68,7 @@ Trong phần quản lý dữ liệu, bạn có thể xóa lịch sử các đợ
 
 Xóa Ứng dụng khỏi thiết bị thường sẽ xóa dữ liệu cục bộ của Ứng dụng. Các tệp đã xuất trước đây và bản sao lưu thiết bị có thể vẫn tồn tại bên ngoài Ứng dụng và cần được quản lý bằng các công cụ của thiết bị hoặc dịch vụ tương ứng.
 
-Các bản ghi đợt đau được lưu cục bộ cho đến khi bạn xóa chúng. Các bản sao phục hồi cục bộ được tạo khi nâng cấp hoặc khôi phục cơ sở dữ liệu có thể tạm thời giữ lại các bản ghi trước đó cho đến khi Ứng dụng xác minh cơ sở dữ liệu và có thể xóa các bản sao đó một cách an toàn. Bản ghi xác nhận kỹ thuật của các lệnh Watch và trạng thái được lưu trong bộ nhớ đệm được lưu riêng và có thể vẫn tồn tại sau khi xóa các đợt đau. Xóa nhật ký không nhất thiết xóa các bản ghi kỹ thuật này, tệp đã xuất hoặc bản sao lưu thiết bị.
+Các dữ liệu khác của Ứng dụng được lưu cục bộ có thể vẫn còn sau khi xóa các đợt đau.
 
 ### 7. Bảo mật thông tin
 

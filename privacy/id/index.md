@@ -60,8 +60,6 @@ Jika Anda memilih mengekspor atau membagikan berkas kepada orang lain, aplikasi,
 
 Pemasangan dan pembaruan Aplikasi, serta pengoperasian platform seluler, dapat melibatkan pemrosesan informasi teknis secara terpisah oleh toko aplikasi atau penyedia perangkat berdasarkan kebijakan privasi mereka sendiri. Kebijakan ini tidak mengatur layanan independen tersebut.
 
-Situs web privasi dan dukungan dihosting di GitHub Pages. GitHub mencatat alamat IP pengunjung untuk tujuan keamanan; lihat [Pernyataan Privasi GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-
 ### 6. Mengekspor dan menghapus informasi
 
 HUSH memungkinkan Anda mengekspor catatan episode yang telah selesai ke dalam berkas untuk penggunaan pribadi. Anda sendiri yang menentukan apakah dan di mana berkas tersebut akan disimpan atau dibagikan.
@@ -70,7 +68,7 @@ Di bagian pengelolaan data, Anda dapat menghapus riwayat episode yang telah sele
 
 Menghapus instalasi Aplikasi dari perangkat biasanya juga menghapus data lokal Aplikasi. Namun, berkas yang pernah diekspor dan cadangan perangkat dapat tetap tersimpan di luar Aplikasi dan perlu dikelola melalui pengaturan perangkat atau layanan terkait.
 
-Catatan episode disimpan secara lokal hingga Anda menghapusnya. Salinan pemulihan lokal yang dibuat untuk peningkatan atau pemulihan basis data dapat menyimpan sementara catatan sebelumnya hingga Aplikasi memverifikasi basis data dan dapat menghapus salinan tersebut dengan aman. Catatan konfirmasi teknis perintah Watch dan status yang disimpan dalam cache disimpan secara terpisah dan dapat tetap ada setelah episode dihapus. Menghapus buku harian tidak selalu menghapus catatan teknis ini, berkas yang diekspor, atau cadangan perangkat.
+Data Aplikasi lain yang disimpan secara lokal dapat tetap ada setelah episode dihapus.
 
 ### 7. Menjaga keamanan informasi
 

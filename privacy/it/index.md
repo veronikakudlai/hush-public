@@ -60,8 +60,6 @@ Se decidi di esportare o condividere un file con un'altra persona, app o servizi
 
 L'installazione e l'aggiornamento dell'App, così come il funzionamento della piattaforma mobile, possono comportare il trattamento indipendente di informazioni tecniche da parte dello store o del fornitore del dispositivo, secondo le rispettive informative sulla privacy. Questa Informativa non disciplina tali servizi indipendenti.
 
-Il sito dedicato alla privacy e all'assistenza è ospitato su GitHub Pages. GitHub registra gli indirizzi IP dei visitatori per finalità di sicurezza; consulta l'[informativa sulla privacy di GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-
 ### 6. Esportazione e cancellazione dei dati
 
 HUSH ti consente di esportare in un file, per uso personale, le annotazioni relative agli episodi conclusi. Decidi tu se e dove salvare o condividere il file.
@@ -70,7 +68,7 @@ Nella sezione di gestione dei dati puoi eliminare la cronologia degli episodi co
 
 Di norma, disinstallando l'App dal dispositivo vengono eliminati anche i suoi dati locali. I file esportati in precedenza e i backup del dispositivo possono però rimanere al di fuori dell'App: per gestirli o eliminarli occorre utilizzare i controlli del dispositivo o del servizio interessato.
 
-Le annotazioni degli episodi sono conservate localmente fino alla loro eliminazione da parte tua. Le copie locali di ripristino create per l'aggiornamento o il recupero del database possono conservare temporaneamente annotazioni precedenti fino a quando l'App verifica il database e può rimuovere tali copie in sicurezza. Le conferme tecniche dei comandi Watch e lo stato nella cache sono conservati separatamente e possono rimanere dopo l'eliminazione degli episodi. Eliminare il diario non cancella necessariamente tali registrazioni tecniche, i file esportati o i backup del dispositivo.
+Altri dati dell'App conservati localmente possono rimanere dopo l'eliminazione degli episodi.
 
 ### 7. Sicurezza delle informazioni
 

@@ -60,8 +60,6 @@ Bir dosyayı dışa aktarmayı veya başka bir kişi, uygulama ya da bulut hizme
 
 Uygulamanın yüklenmesi, güncellenmesi ve mobil platformun işletilmesi sırasında uygulama mağazası veya cihaz sağlayıcısı, kendi gizlilik koşulları çerçevesinde teknik bilgiler işleyebilir. Bu Politika söz konusu bağımsız hizmetleri kapsamaz.
 
-Gizlilik ve destek sitesi GitHub Pages üzerinde barındırılır. GitHub, güvenlik amacıyla ziyaretçilerin IP adreslerini kaydeder; [GitHub Gizlilik Bildirimi](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) belgesine bakın.
-
 ### 6. Bilgilerinizi dışa aktarma ve silme
 
 HUSH, tamamlanan atak kayıtlarınızı kişisel kullanımınız için bir dosyaya aktarmanıza olanak tanır. Dosyayı saklayıp saklamayacağınıza ve nerede saklayacağınıza veya paylaşacağınıza siz karar verirsiniz.
@@ -70,7 +68,7 @@ Veri yönetimi bölümünde tamamlanan atakların geçmişini veya kaydedilen t�
 
 Uygulamayı cihazınızdan silmek genellikle yerel uygulama verilerini de kaldırır. Önceden dışa aktarılmış dosyalar ve cihaz yedekleri Uygulamanın dışında kalabilir; bunları ilgili cihazın veya hizmetin denetimleriyle yönetmeniz gerekir.
 
-Atak kayıtları siz silene kadar yerel olarak saklanır. Veritabanı güncellemesi veya kurtarma işlemleri için oluşturulan yerel kurtarma kopyaları, Uygulama veritabanını doğrulayıp bu kopyaları güvenle kaldırabilene kadar önceki kayıtları geçici olarak içerebilir. Watch komutlarının teknik onay kayıtları ve önbelleğe alınan durum ayrı saklanır ve ataklar silindikten sonra kalabilir. Günlüğü silmek bu teknik kayıtların, dışa aktarılan dosyaların veya cihaz yedeklerinin de silinmesini zorunlu olarak sağlamaz.
+Ataklar silindikten sonra Uygulamanın yerel olarak saklanan diğer verileri kalabilir.
 
 ### 7. Bilgilerinizin güvenliği
 

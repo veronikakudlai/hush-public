@@ -60,8 +60,6 @@ Wenn Sie eine Datei selbst exportieren oder mit einer Person, einer anderen App 
 
 Bei der Installation und Aktualisierung der App sowie beim Betrieb der mobilen Plattform können technische Informationen unabhängig davon durch den App-Store-Betreiber oder Geräteanbieter nach dessen eigenen Datenschutzbestimmungen verarbeitet werden. Diese Datenschutzerklärung gilt nicht für solche eigenständigen Dienste.
 
-Die Datenschutz- und Support-Website wird über GitHub Pages bereitgestellt. GitHub protokolliert die IP-Adressen von Besuchern zu Sicherheitszwecken; siehe die [Datenschutzerklärung von GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-
 ### 6. Daten exportieren und löschen
 
 Mit HUSH können Sie Aufzeichnungen über abgeschlossene Episoden für den persönlichen Gebrauch in eine Datei exportieren. Sie bestimmen selbst, ob und wo Sie diese Datei speichern oder weitergeben.
@@ -70,7 +68,7 @@ Im Bereich zur Datenverwaltung können Sie den Verlauf abgeschlossener Episoden 
 
 Wenn Sie die App von Ihrem Gerät entfernen, werden in der Regel auch ihre lokalen App-Daten gelöscht. Bereits exportierte Dateien und Gerätesicherungen können jedoch außerhalb der App bestehen bleiben. Nutzen Sie die entsprechenden Einstellungen Ihres Geräts oder Dienstes, um diese zu verwalten oder zu löschen.
 
-Episodenaufzeichnungen werden lokal aufbewahrt, bis Sie sie löschen. Lokale Wiederherstellungskopien, die bei Datenbankaktualisierungen oder zur Wiederherstellung erstellt werden, können frühere Aufzeichnungen vorübergehend enthalten, bis die App die Datenbank überprüft hat und diese Kopien sicher entfernen kann. Technische Bestätigungsprotokolle der Watch-Befehle und zwischengespeicherter Status werden getrennt gespeichert und können nach dem Löschen von Episoden bestehen bleiben. Das Löschen des Tagebuchs entfernt nicht zwangsläufig diese technischen Aufzeichnungen, exportierte Dateien oder Gerätesicherungen.
+Andere lokal gespeicherte App-Daten können nach dem Löschen von Episoden bestehen bleiben.
 
 ### 7. Schutz Ihrer Informationen
 
