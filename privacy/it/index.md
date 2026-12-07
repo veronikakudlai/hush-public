@@ -34,6 +34,8 @@ Alcune di queste informazioni possono riguardare la tua salute. Sono utilizzate 
 
 HUSH non è pensata per conservare documenti d'identità, dati di pagamento o altre informazioni sensibili non pertinenti alle sue funzioni. Ti consigliamo di non inserire questi dati nei campi di testo libero.
 
+Per gestire le annotazioni, l'App conserva anche identificativi locali, marcature temporali e il fuso orario originario dell'episodio. Se attivi il monitoraggio del ciclo e selezioni il ciclo mestruale come fattore, tale scelta viene salvata con l'episodio. Il numero di giorni di utilizzo e le date pertinenti sono registrati localmente per programmare le richieste facoltative di valutazione su App Store, senza utilizzare dati sanitari.
+
 ### 3. Dove vengono conservate le informazioni
 
 Nella versione attuale di HUSH, le annotazioni e le preferenze vengono salvate localmente sul tuo dispositivo. Per utilizzare queste funzioni non devi creare un account HUSH né inviare i tuoi dati a un server gestito dallo sviluppatore.

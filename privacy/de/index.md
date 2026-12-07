@@ -34,6 +34,8 @@ Ein Teil dieser Angaben kann Gesundheitsdaten betreffen. Die App verwendet sie, 
 
 HUSH ist nicht für die Speicherung von Ausweisdokumenten, Zahlungsinformationen oder anderen, für die Nutzung nicht benötigten sensiblen Angaben vorgesehen. Bitte tragen Sie solche Informationen nicht in Freitextfelder ein.
 
+Zur Verwaltung der Aufzeichnungen speichert die App auch lokale Kennungen, Zeitstempel und die ursprüngliche Zeitzone der Episode. Wenn Sie die Zykluserfassung aktivieren und den Menstruationszyklus als Faktor auswählen, wird diese Auswahl zusammen mit der Episode gespeichert. Die Anzahl der Nutzungstage und relevante Datumsangaben werden lokal gespeichert, um freiwillige Bewertungsanfragen im App Store zeitlich zu planen; Gesundheitsaufzeichnungen werden dafür nicht verwendet.
+
 ### 3. Wo Ihre Daten gespeichert werden
 
 In der aktuellen Version von HUSH werden Ihre Einträge und Einstellungen lokal auf Ihrem Gerät gespeichert. Sie müssen weder ein HUSH-Konto anlegen noch Ihre Angaben an einen vom Entwickler betriebenen Server senden, um diese Funktionen zu nutzen.

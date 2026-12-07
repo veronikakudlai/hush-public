@@ -34,6 +34,8 @@ Parte de esta información puede estar relacionada con tu salud. Se utiliza para
 
 HUSH no está diseñada para guardar documentos de identidad, datos de pago ni otra información sensible que no guarde relación con su finalidad. Te recomendamos que no introduzcas esos datos en los campos de texto libre.
 
+Para gestionar los registros, la aplicación también guarda identificadores locales, marcas de tiempo y la zona horaria original del episodio. Si activas el seguimiento del ciclo y seleccionas el ciclo menstrual como factor, esa elección se guarda junto con el episodio. El número de días de uso y las fechas pertinentes se conservan localmente para programar solicitudes opcionales de valoración en App Store, sin utilizar los registros de salud.
+
 ### 3. Dónde se almacena tu información
 
 En la versión actual de HUSH, tus registros y preferencias se guardan localmente en tu dispositivo. No necesitas crear una cuenta de HUSH ni enviar tus datos a un servidor gestionado por quien desarrolla la aplicación para utilizar estas funciones.

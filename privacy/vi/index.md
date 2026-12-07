@@ -30,9 +30,11 @@ Tùy thuộc vào cách bạn sử dụng HUSH, Ứng dụng có thể lưu tr�
 - ghi chú cá nhân và thông tin về cách một đợt đau kết thúc;
 - các tùy chọn, bao gồm ngôn ngữ và cài đặt hiển thị.
 
-Một số thông tin này có thể liên quan đến sức khỏe của bạn. Chúng được sử dụng để hiển thị các bản ghi, lịch sử và bản tổng hợp trung lập trong Ứng dụng.
+Một số thông tin này có thể liên quan đến sức khỏe của bạn. Chúng được sử dụng để hiển thị các bản ghi, lịch sử và bản tổng hợp mang tính mô tả trong Ứng dụng.
 
-HUSH không được thiết kế để lưu trữ giấy tờ tùy thân, thông tin thanh toán hoặc thông tin nhạy cảm không liên quan đến mục đích của Ứng dụng. Chúng tôi khuyến nghị bạn không nhập những thông tin như vậy vào các trường văn bản tự do.
+HUSH không nhằm mục đích lưu trữ giấy tờ tùy thân, thông tin thanh toán hoặc thông tin nhạy cảm không liên quan đến mục đích của Ứng dụng. Chúng tôi khuyến nghị bạn không nhập những thông tin như vậy vào các trường văn bản tự do.
+
+Để quản lý các bản ghi, Ứng dụng cũng lưu mã định danh cục bộ, dấu thời gian và múi giờ ban đầu của đợt đau. Nếu bạn bật tính năng theo dõi chu kỳ và chọn chu kỳ kinh nguyệt làm yếu tố liên quan, lựa chọn đó được lưu cùng đợt đau. Số ngày sử dụng và các ngày liên quan được lưu cục bộ để lên lịch hiển thị lời mời đánh giá tùy chọn trên App Store mà không sử dụng hồ sơ sức khỏe.
 
 ### 3. Nơi lưu trữ thông tin của bạn
 

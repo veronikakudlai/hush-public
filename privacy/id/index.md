@@ -34,6 +34,8 @@ Sebagian informasi tersebut mungkin berkaitan dengan kesehatan Anda. Informasi i
 
 HUSH tidak ditujukan untuk menyimpan dokumen identitas, informasi pembayaran, atau data sensitif lain yang tidak terkait dengan tujuan Aplikasi. Kami menyarankan agar Anda tidak memasukkan informasi tersebut ke kolom teks bebas.
 
+Untuk mengelola catatan, Aplikasi juga menyimpan pengenal lokal, stempel waktu, dan zona waktu awal episode. Jika Anda mengaktifkan pelacakan siklus dan memilih siklus menstruasi sebagai faktor, pilihan tersebut disimpan bersama episode. Jumlah hari penggunaan dan tanggal terkait disimpan secara lokal untuk menjadwalkan permintaan penilaian opsional di App Store, tanpa menggunakan catatan kesehatan.
+
 ### 3. Tempat informasi Anda disimpan
 
 Pada versi HUSH saat ini, catatan dan preferensi Anda disimpan secara lokal di perangkat. Anda tidak perlu membuat akun HUSH atau mengirim catatan ke server yang dikelola pengembang untuk menggunakan fitur tersebut.

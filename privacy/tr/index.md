@@ -34,6 +34,8 @@ Bu bilgilerin bazıları sağlığınızla ilgili olabilir. Bilgileriniz, kayıt
 
 HUSH; kimlik belgeleri, ödeme bilgileri veya uygulamanın amacıyla ilgisi olmayan diğer hassas bilgileri saklamak için tasarlanmamıştır. Bu tür bilgileri serbest metin alanlarına girmemenizi öneririz.
 
+Uygulama, kayıtları yönetmek için yerel tanımlayıcıları, zaman damgalarını ve atağın başlangıcındaki saat dilimini de saklar. Döngü takibini açıp adet döngüsünü bir etken olarak seçerseniz bu seçim atakla birlikte saklanır. App Store'daki isteğe bağlı puanlama istemlerini zamanlamak için kullanım günü sayısı ve ilgili tarihler yerel olarak saklanır; bu amaçla sağlık kayıtları kullanılmaz.
+
 ### 3. Bilgileriniz nerede saklanır?
 
 HUSH'ın mevcut sürümünde girişleriniz ve tercihleriniz cihazınızda yerel olarak saklanır. Bu özellikleri kullanmak için HUSH hesabı oluşturmanız veya bilgilerinizi geliştiricinin işlettiği bir sunucuya göndermeniz gerekmez.
