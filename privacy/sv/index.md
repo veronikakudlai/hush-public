@@ -60,8 +60,6 @@ Om du väljer att exportera eller dela en fil med en annan person, app eller mol
 
 Installation, uppdateringar av Appen och den mobila plattformens funktion kan innebära att teknisk information behandlas oberoende av din appbutik eller enhetsleverantör enligt deras egna integritetsvillkor. Denna policy reglerar inte dessa oberoende tjänster.
 
-Webbplatsen för integritet och support tillhandahålls via GitHub Pages. GitHub loggar besökares IP-adresser av säkerhetsskäl; se [GitHubs integritetspolicy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-
 ### 6. Export och radering av din information
 
 Med HUSH kan du exportera registreringar av avslutade episoder till en fil för personligt bruk. Du bestämmer om och var filen ska sparas eller delas.
@@ -70,7 +68,7 @@ I avsnittet för datahantering kan du radera historiken över avslutade episoder
 
 Om du tar bort Appen från din enhet tas dess lokala appdata i regel bort. Tidigare exporterade filer och säkerhetskopior av enheten kan finnas kvar utanför Appen och måste hanteras med den aktuella enhetens eller tjänstens funktioner.
 
-Episodregistreringar sparas lokalt tills du raderar dem. Lokala återställningskopior som skapas vid uppgradering eller återställning av databasen kan tillfälligt innehålla tidigare registreringar tills Appen har verifierat databasen och säkert kan ta bort kopiorna. Tekniska kvittenser för Watch-kommandon och cachad status lagras separat och kan finnas kvar efter radering av episoder. Radering av dagboken innebär inte nödvändigtvis att dessa tekniska uppgifter, exporterade filer eller säkerhetskopior raderas.
+Andra lokalt lagrade appdata kan finnas kvar efter att episoder har raderats.
 
 ### 7. Informationssäkerhet
 

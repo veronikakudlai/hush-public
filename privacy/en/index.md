@@ -60,8 +60,6 @@ If you choose to export or share a file with another person, application, or clo
 
 App installation, updates, and operation of the mobile platform may involve technical information processed independently by your app marketplace or device provider under its own privacy terms. This Policy does not govern those independent services.
 
-The privacy and support website is hosted on GitHub Pages. GitHub logs visitors' IP addresses for security purposes; see the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-
 ### 6. Exporting and deleting your information
 
 HUSH allows you to export completed episode records into a file for your personal use. You decide whether and where to save or share that file.
@@ -70,7 +68,7 @@ The data management section allows you to delete completed episode history or al
 
 Deleting the App from your device will generally remove its local app data. Previously exported files and device backups may remain outside the App and must be managed using the applicable device or service controls.
 
-Episode records are retained locally until you delete them. Local recovery copies created for database upgrades or recovery may temporarily retain earlier records until the App verifies the database and can safely remove those copies. Technical Watch command receipts and cached state are stored separately and may remain after episode deletion. Deleting the diary does not necessarily erase those technical records, exports or device backups.
+Other locally stored App data may remain after episode deletion.
 
 ### 7. Keeping information secure
 

@@ -60,8 +60,6 @@ Si vous choisissez d’exporter ou de partager un fichier avec une autre personn
 
 L’installation, les mises à jour de l’Application et le fonctionnement de la plateforme mobile peuvent impliquer des informations techniques traitées indépendamment par votre boutique d’applications ou le fournisseur de votre appareil selon leurs propres règles de confidentialité. La présente politique ne régit pas ces services indépendants.
 
-Le site de confidentialité et d’assistance est hébergé sur GitHub Pages. GitHub journalise les adresses IP des visiteurs à des fins de sécurité ; consultez la [déclaration de confidentialité de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-
 ### 6. Exportation et suppression de vos informations
 
 HUSH vous permet d’exporter les enregistrements d’épisodes terminés dans un fichier pour votre usage personnel. Vous choisissez si et où vous souhaitez enregistrer ou partager ce fichier.
@@ -70,7 +68,7 @@ La section de gestion des données permet de supprimer l’historique des épiso
 
 La suppression de l’Application de votre appareil entraîne généralement la suppression de ses données locales. Les fichiers précédemment exportés et les sauvegardes de l’appareil peuvent subsister en dehors de l’Application et doivent être gérés au moyen des commandes de l’appareil ou du service concerné.
 
-Les enregistrements d’épisodes sont conservés localement jusqu’à leur suppression par vos soins. Les copies locales de récupération créées lors de mises à niveau ou de la récupération de la base de données peuvent temporairement contenir des enregistrements antérieurs jusqu’à ce que l’Application vérifie la base et puisse supprimer ces copies en toute sécurité. Les accusés techniques des commandes Watch et l’état mis en cache sont conservés séparément et peuvent subsister après la suppression des épisodes. La suppression du journal n’efface pas nécessairement ces enregistrements techniques, les fichiers exportés ou les sauvegardes de l’appareil.
+D’autres données de l’Application conservées localement peuvent subsister après la suppression des épisodes.
 
 ### 7. Sécurité des informations
 

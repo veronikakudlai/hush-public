@@ -60,8 +60,6 @@ Jeśli zdecydujesz się wyeksportować lub udostępnić plik innej osobie, aplik
 
 Instalacja i aktualizacje Aplikacji oraz działanie platformy mobilnej mogą wiązać się z niezależnym przetwarzaniem informacji technicznych przez sklep z aplikacjami lub dostawcę urządzenia zgodnie z ich własnymi zasadami prywatności. Niniejsza Polityka nie reguluje działania tych niezależnych usług.
 
-Witryna dotycząca prywatności i wsparcia jest hostowana w GitHub Pages. GitHub rejestruje adresy IP odwiedzających w celach bezpieczeństwa; zobacz [oświadczenie GitHub dotyczące prywatności](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-
 ### 6. Eksportowanie i usuwanie Twoich informacji
 
 HUSH umożliwia eksportowanie zapisów zakończonych epizodów do pliku na własny użytek. To Ty decydujesz, czy i gdzie zapisać lub udostępnić ten plik.
@@ -70,7 +68,7 @@ W sekcji zarządzania danymi możesz usunąć historię zakończonych epizodów 
 
 Usunięcie Aplikacji z urządzenia zazwyczaj powoduje usunięcie jej lokalnych danych. Wcześniej wyeksportowane pliki i kopie zapasowe urządzenia mogą pozostać poza Aplikacją i należy nimi zarządzać za pomocą odpowiednich funkcji urządzenia lub usługi.
 
-Zapisy epizodów są przechowywane lokalnie do czasu ich usunięcia przez Ciebie. Lokalne kopie odzyskiwania utworzone na potrzeby aktualizacji lub odzyskiwania bazy danych mogą tymczasowo zawierać wcześniejsze zapisy do czasu zweryfikowania bazy przez Aplikację i możliwości bezpiecznego usunięcia kopii. Techniczne potwierdzenia poleceń Watch i stan w pamięci podręcznej są przechowywane oddzielnie i mogą pozostać po usunięciu epizodów. Usunięcie dziennika nie musi usuwać tych zapisów technicznych, wyeksportowanych plików ani kopii zapasowych urządzenia.
+Po usunięciu epizodów inne dane Aplikacji przechowywane lokalnie mogą pozostać.
 
 ### 7. Bezpieczeństwo informacji
 

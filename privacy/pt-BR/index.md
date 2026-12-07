@@ -60,8 +60,6 @@ Se você optar por exportar ou compartilhar um arquivo com outra pessoa, aplicat
 
 A instalação, as atualizações do Aplicativo e o funcionamento da plataforma móvel podem envolver informações técnicas tratadas de forma independente pela loja de aplicativos ou pelo fornecedor do seu dispositivo, de acordo com seus próprios termos de privacidade. Esta Política não rege esses serviços independentes.
 
-O site de privacidade e suporte é hospedado no GitHub Pages. O GitHub registra endereços IP de visitantes para fins de segurança; consulte a [Declaração de Privacidade do GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-
 ### 6. Exportação e exclusão de suas informações
 
 O HUSH permite exportar os registros de episódios concluídos para um arquivo de uso pessoal. Você decide se e onde deseja salvar ou compartilhar esse arquivo.
@@ -70,7 +68,7 @@ A seção de gerenciamento de dados permite excluir o histórico de episódios c
 
 A exclusão do Aplicativo do seu dispositivo geralmente remove seus dados locais. Arquivos exportados anteriormente e backups do dispositivo podem permanecer fora do Aplicativo e devem ser gerenciados por meio dos controles do dispositivo ou serviço correspondente.
 
-Os registros de episódios são mantidos localmente até que você os exclua. Cópias locais de recuperação criadas durante atualizações ou recuperação do banco de dados podem manter temporariamente registros anteriores até que o Aplicativo verifique o banco de dados e possa remover essas cópias com segurança. Confirmações técnicas de comandos do Watch e o estado em cache são armazenados separadamente e podem permanecer após a exclusão dos episódios. Excluir o diário não implica necessariamente apagar esses registros técnicos, arquivos exportados ou backups do dispositivo.
+Outros dados do Aplicativo armazenados localmente podem permanecer após a exclusão dos episódios.
 
 ### 7. Segurança das informações
 

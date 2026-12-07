@@ -60,8 +60,6 @@ Als u ervoor kiest een bestand te exporteren of te delen met een andere persoon,
 
 Bij installatie, updates van de App en het functioneren van het mobiele platform kan technische informatie onafhankelijk worden verwerkt door uw appwinkel of aanbieder van het apparaat, overeenkomstig hun eigen privacyvoorwaarden. Dit beleid is niet van toepassing op die onafhankelijke diensten.
 
-De website voor privacy en ondersteuning wordt gehost op GitHub Pages. GitHub registreert IP-adressen van bezoekers voor beveiligingsdoeleinden; zie de [privacyverklaring van GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-
 ### 6. Uw informatie exporteren en verwijderen
 
 Met HUSH kunt u gegevens van afgeronde episodes exporteren naar een bestand voor persoonlijk gebruik. U bepaalt of en waar u dat bestand opslaat of deelt.
@@ -70,7 +68,7 @@ In het gedeelte voor gegevensbeheer kunt u de geschiedenis van afgeronde episode
 
 Als u de App van uw apparaat verwijdert, worden de lokale appgegevens doorgaans verwijderd. Eerder geëxporteerde bestanden en apparaatback-ups kunnen buiten de App blijven bestaan en moeten worden beheerd met de daarvoor bestemde functies van het apparaat of de dienst.
 
-Episodegegevens worden lokaal bewaard totdat u ze verwijdert. Lokale herstelkopieën die bij database-upgrades of herstel worden gemaakt, kunnen tijdelijk eerdere gegevens bevatten totdat de App de database heeft gecontroleerd en de kopieën veilig kan verwijderen. Technische ontvangstbevestigingen van Watch-opdrachten en de gecachte status worden apart bewaard en kunnen na verwijdering van episodes blijven bestaan. Het verwijderen van het dagboek wist niet noodzakelijk deze technische gegevens, geëxporteerde bestanden of apparaatback-ups.
+Andere lokaal opgeslagen App-gegevens kunnen na het verwijderen van episodes behouden blijven.
 
 ### 7. Informatie beveiligen
 
