@@ -8,7 +8,8 @@ permalink: /privacy/en/
 # HUSH Privacy Policy
 
 **Effective date:** 30 October 2026  
-**Privacy contact:** privacy_policy.ios@proton.me
+**Privacy contact:** privacy_policy.ios@proton.me  
+**Last updated: 7 December 2026**
 
 ### 1. Introduction
 
@@ -33,11 +34,13 @@ Some of this information may relate to your health. It is used to display your r
 
 HUSH is not intended for storing identity documents, payment details, or unrelated sensitive information. We recommend that you do not enter such details into free-text fields.
 
+For record management, the App also stores local identifiers, timestamps and the episode's original time zone. If you enable cycle tracking and select the menstrual-cycle factor, that choice is saved with the episode. A local count of usage days and relevant dates is used to schedule optional App Store rating prompts, without using health records.
+
 ### 3. Where your information is stored
 
 In the current version of HUSH, your entries and preferences are stored locally on your device. You do not need to create a HUSH account or send your entries to a developer-operated server to use these features.
 
-Using the App does not, by itself, give the developer remote access to your personal records. Information saved in HUSH is accessed through the App on the device where it was created.
+Using the App does not, by itself, give the developer remote access to your personal records. Your diary and profile remain on the iPhone. If you use the paired Apple Watch, the App exchanges limited active-episode identifiers and start times, practice status, the haptics setting and control commands (including the selected episode outcome) through Apple's WatchConnectivity. The Watch may cache that state and pending commands locally; the full diary and profile are not synchronized to it. When Live Activities are enabled, the active episode identifier, start time and language are provided to ActivityKit on the device. The presence and duration of an active episode may be visible on system surfaces, including the Lock Screen. You can disable Live Activities in system settings.
 
 The security and availability of locally stored information also depend on your device and operating-system settings. If device backup is enabled, App data may be included in backups handled by your chosen provider. Such backups are subject to that provider’s terms and your device settings.
 
@@ -64,6 +67,8 @@ HUSH allows you to export completed episode records into a file for your persona
 The data management section allows you to delete completed episode history or all saved episodes. Deleting episodes does not necessarily delete profile preferences, which are stored separately from episode history.
 
 Deleting the App from your device will generally remove its local app data. Previously exported files and device backups may remain outside the App and must be managed using the applicable device or service controls.
+
+Other locally stored App data may remain after episode deletion.
 
 ### 7. Keeping information secure
 
@@ -92,3 +97,5 @@ For questions about this Policy or HUSH, please contact the developer:
 **Contact:** privacy_policy.ios@proton.me.
 
 **Technical support:** [GitHub Issues](https://github.com/veronikakudlai/hush-public/issues). Issues are public: do not post health records, personal notes or other private information. Use the email above for confidential inquiries.
+
+If you contact the developer by email, your email address and message are received and used to respond to your inquiry. You may also use this address for privacy requests. Avoid sending health records or other sensitive information unless necessary.

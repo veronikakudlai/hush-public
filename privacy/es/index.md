@@ -8,7 +8,8 @@ permalink: /privacy/es/
 # Política de privacidad de HUSH
 
 **Fecha de entrada en vigor:** 30 de octubre de 2026  
-**Contacto para consultas sobre privacidad:** privacy_policy.ios@proton.me
+**Contacto para consultas sobre privacidad:** privacy_policy.ios@proton.me  
+**Última actualización: 7 de diciembre de 2026**
 
 ### 1. Introducción
 
@@ -33,11 +34,13 @@ Parte de esta información puede estar relacionada con tu salud. Se utiliza para
 
 HUSH no está diseñada para guardar documentos de identidad, datos de pago ni otra información sensible que no guarde relación con su finalidad. Te recomendamos que no introduzcas esos datos en los campos de texto libre.
 
+Para gestionar los registros, la aplicación también guarda identificadores locales, marcas de tiempo y la zona horaria original del episodio. Si activas el seguimiento del ciclo y seleccionas el ciclo menstrual como factor, esa elección se guarda junto con el episodio. El número de días de uso y las fechas pertinentes se conservan localmente para programar solicitudes opcionales de valoración en App Store, sin utilizar los registros de salud.
+
 ### 3. Dónde se almacena tu información
 
 En la versión actual de HUSH, tus registros y preferencias se guardan localmente en tu dispositivo. No necesitas crear una cuenta de HUSH ni enviar tus datos a un servidor gestionado por quien desarrolla la aplicación para utilizar estas funciones.
 
-El simple hecho de usar la aplicación no concede al desarrollador acceso remoto a tus registros personales. La información guardada en HUSH se consulta a través de la aplicación en el dispositivo donde se creó.
+El simple hecho de usar la aplicación no concede al desarrollador acceso remoto a tus registros personales. Tu diario y perfil permanecen en el iPhone. Si utilizas un Apple Watch enlazado, la aplicación intercambia mediante WatchConnectivity de Apple información limitada sobre el episodio activo (identificador y hora de inicio), el estado de la práctica, el ajuste de respuesta háptica y órdenes de control (incluido el resultado elegido del episodio). El reloj puede guardar localmente ese estado y las órdenes pendientes; no se sincronizan con él el diario completo ni el perfil. Cuando están activadas las actividades en directo, el identificador y la hora de inicio del episodio activo y el idioma se proporcionan a ActivityKit en el dispositivo. La existencia y duración de un episodio activo pueden ser visibles en interfaces del sistema, incluida la pantalla de bloqueo. Puedes desactivar las actividades en directo en los ajustes del sistema.
 
 La seguridad y disponibilidad de los datos guardados localmente también dependen del dispositivo y de la configuración del sistema operativo. Si tienes activada una copia de seguridad del dispositivo, los datos de la aplicación pueden incluirse en las copias gestionadas por el proveedor que hayas elegido. Dichas copias están sujetas a sus condiciones y a la configuración de tu dispositivo.
 
@@ -64,6 +67,8 @@ HUSH te permite exportar a un archivo los registros de episodios finalizados par
 En la sección de gestión de datos puedes eliminar el historial de episodios finalizados o todos los episodios guardados. La eliminación de episodios no implica necesariamente eliminar las preferencias del perfil, que se almacenan por separado.
 
 Al desinstalar la aplicación del dispositivo, normalmente también se eliminan sus datos locales. Sin embargo, los archivos exportados anteriormente y las copias de seguridad del dispositivo pueden conservarse fuera de la aplicación y deben gestionarse mediante los controles del dispositivo o servicio correspondiente.
+
+Otros datos de la aplicación almacenados localmente pueden permanecer después de eliminar los episodios.
 
 ### 7. Seguridad de la información
 
@@ -92,3 +97,5 @@ Si tienes preguntas sobre esta Política o HUSH, puedes contactar con el desarro
 **Contacto:** privacy_policy.ios@proton.me.
 
 **Asistencia técnica:** [GitHub Issues](https://github.com/veronikakudlai/hush-public/issues). Las incidencias son públicas: no publiques datos de salud ni información personal. Para consultas privadas, utiliza el correo indicado.
+
+Si contactas con el desarrollador por correo electrónico, este recibe tu dirección y tu mensaje y los utiliza para responder a tu consulta. También puedes utilizar esa dirección para solicitudes de privacidad. Evita enviar registros de salud u otra información sensible salvo que sea necesario.
