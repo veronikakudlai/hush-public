@@ -8,7 +8,8 @@ permalink: /privacy/pl/
 # Polityka prywatności HUSH
 
 **Data wejścia w życie:** 30 października 2026 r.  
-**Kontakt w sprawach prywatności:** privacy_policy.ios@proton.me
+**Kontakt w sprawach prywatności:** privacy_policy.ios@proton.me  
+**Ostatnia aktualizacja: 7 grudnia 2026 r.**
 
 ### 1. Wprowadzenie
 
@@ -37,7 +38,7 @@ HUSH nie jest przeznaczona do przechowywania dokumentów tożsamości, danych p�
 
 W aktualnej wersji HUSH wprowadzone przez Ciebie dane i preferencje są przechowywane lokalnie na Twoim urządzeniu. Aby korzystać z tych funkcji, nie musisz tworzyć konta HUSH ani przesyłać swoich zapisów na serwer zarządzany przez dewelopera.
 
-Samo korzystanie z Aplikacji nie daje deweloperowi zdalnego dostępu do Twoich osobistych zapisów. Informacje zapisane w HUSH są dostępne za pośrednictwem Aplikacji na urządzeniu, na którym zostały utworzone.
+Samo korzystanie z Aplikacji nie daje deweloperowi zdalnego dostępu do Twoich osobistych zapisów. Twój dziennik i profil pozostają na iPhonie. Jeśli korzystasz ze sparowanego Apple Watch, Aplikacja za pośrednictwem WatchConnectivity firmy Apple wymienia ograniczone informacje o aktywnym epizodzie (identyfikator i czas rozpoczęcia), stan praktyki, ustawienie haptyki oraz polecenia sterujące (w tym wybrany wynik epizodu). Zegarek może przechowywać lokalnie ten stan i oczekujące polecenia; pełny dziennik i profil nie są z nim synchronizowane. Jeśli aktywności na żywo są włączone, identyfikator i czas rozpoczęcia aktywnego epizodu oraz język są przekazywane do ActivityKit na urządzeniu. Informacja o trwającym epizodzie i czasie jego trwania może być widoczna w interfejsie systemowym, w tym na ekranie blokady. Możesz wyłączyć aktywności na żywo w ustawieniach systemu.
 
 Bezpieczeństwo i dostępność informacji przechowywanych lokalnie zależą również od Twojego urządzenia oraz ustawień systemu operacyjnego. Jeżeli tworzenie kopii zapasowych urządzenia jest włączone, dane Aplikacji mogą być uwzględniane w kopiach zapasowych obsługiwanych przez wybranego przez Ciebie dostawcę usług. Kopie te podlegają warunkom tego dostawcy oraz ustawieniom Twojego urządzenia.
 
@@ -57,6 +58,8 @@ Jeśli zdecydujesz się wyeksportować lub udostępnić plik innej osobie, aplik
 
 Instalacja i aktualizacje Aplikacji oraz działanie platformy mobilnej mogą wiązać się z niezależnym przetwarzaniem informacji technicznych przez sklep z aplikacjami lub dostawcę urządzenia zgodnie z ich własnymi zasadami prywatności. Niniejsza Polityka nie reguluje działania tych niezależnych usług.
 
+Witryna dotycząca prywatności i wsparcia jest hostowana w GitHub Pages. GitHub rejestruje adresy IP odwiedzających w celach bezpieczeństwa; zobacz [oświadczenie GitHub dotyczące prywatności](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
 ### 6. Eksportowanie i usuwanie Twoich informacji
 
 HUSH umożliwia eksportowanie zapisów zakończonych epizodów do pliku na własny użytek. To Ty decydujesz, czy i gdzie zapisać lub udostępnić ten plik.
@@ -64,6 +67,8 @@ HUSH umożliwia eksportowanie zapisów zakończonych epizodów do pliku na włas
 W sekcji zarządzania danymi możesz usunąć historię zakończonych epizodów lub wszystkie zapisane epizody. Usunięcie epizodów nie musi oznaczać usunięcia preferencji profilu, które są przechowywane oddzielnie od historii epizodów.
 
 Usunięcie Aplikacji z urządzenia zazwyczaj powoduje usunięcie jej lokalnych danych. Wcześniej wyeksportowane pliki i kopie zapasowe urządzenia mogą pozostać poza Aplikacją i należy nimi zarządzać za pomocą odpowiednich funkcji urządzenia lub usługi.
+
+Zapisy epizodów są przechowywane lokalnie do czasu ich usunięcia przez Ciebie. Lokalne kopie odzyskiwania utworzone na potrzeby aktualizacji lub odzyskiwania bazy danych mogą tymczasowo zawierać wcześniejsze zapisy do czasu zweryfikowania bazy przez Aplikację i możliwości bezpiecznego usunięcia kopii. Techniczne potwierdzenia poleceń Watch i stan w pamięci podręcznej są przechowywane oddzielnie i mogą pozostać po usunięciu epizodów. Usunięcie dziennika nie musi usuwać tych zapisów technicznych, wyeksportowanych plików ani kopii zapasowych urządzenia.
 
 ### 7. Bezpieczeństwo informacji
 
@@ -92,3 +97,5 @@ W przypadku pytań dotyczących niniejszej Polityki lub HUSH skontaktuj się z d
 **Kontakt:** privacy_policy.ios@proton.me.
 
 **Wsparcie techniczne:** [GitHub Issues](https://github.com/veronikakudlai/hush-public/issues). Zgłoszenia są publiczne: nie publikuj tam danych dotyczących zdrowia, osobistych notatek ani innych prywatnych informacji. W sprawach poufnych korzystaj z powyższego adresu e-mail.
+
+Jeśli skontaktujesz się z deweloperem pocztą elektroniczną, Twój adres e-mail i wiadomość zostaną odebrane i wykorzystane do udzielenia odpowiedzi. Tego adresu możesz również używać do składania wniosków dotyczących prywatności. Nie przesyłaj danych dotyczących zdrowia ani innych informacji wrażliwych, chyba że jest to konieczne.

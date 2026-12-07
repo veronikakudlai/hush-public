@@ -8,7 +8,8 @@ permalink: /privacy/sv/
 # Integritetspolicy för HUSH
 
 **Gäller från:** 30 oktober 2026  
-**Kontakt för integritetsfrågor:** privacy_policy.ios@proton.me
+**Kontakt för integritetsfrågor:** privacy_policy.ios@proton.me  
+**Senast uppdaterad: 7 december 2026**
 
 ### 1. Inledning
 
@@ -37,7 +38,7 @@ HUSH är inte avsedd för lagring av identitetshandlingar, betalningsuppgifter e
 
 I den aktuella versionen av HUSH lagras dina registreringar och inställningar lokalt på din enhet. Du behöver inte skapa ett HUSH-konto eller skicka dina registreringar till en server som drivs av utvecklaren för att använda dessa funktioner.
 
-Användningen av Appen ger inte i sig utvecklaren fjärråtkomst till dina personliga registreringar. Information som sparas i HUSH nås via Appen på den enhet där informationen skapades.
+Användningen av Appen ger inte i sig utvecklaren fjärråtkomst till dina personliga registreringar. Din dagbok och profil finns kvar på iPhone. Om du använder en parkopplad Apple Watch utbyter Appen via Apples WatchConnectivity begränsade uppgifter om den aktiva episoden (identifierare och starttid), övningens status, haptikinställningen och styrkommandon (inklusive valt utfall för episoden). Klockan kan lagra detta tillstånd och väntande kommandon lokalt; hela dagboken och profilen synkroniseras inte till klockan. När liveaktiviteter är aktiverade lämnas den aktiva episodens identifierare och starttid samt språk till ActivityKit på enheten. Förekomsten och längden av en aktiv episod kan visas i systemets gränssnitt, bland annat på låsskärmen. Du kan stänga av liveaktiviteter i systeminställningarna.
 
 Säkerheten och tillgängligheten för lokalt lagrad information beror också på din enhet och operativsystemets inställningar. Om säkerhetskopiering av enheten är aktiverad kan Appens data ingå i säkerhetskopior som hanteras av den leverantör du valt. Sådana säkerhetskopior omfattas av leverantörens villkor och dina enhetsinställningar.
 
@@ -57,6 +58,8 @@ Om du väljer att exportera eller dela en fil med en annan person, app eller mol
 
 Installation, uppdateringar av Appen och den mobila plattformens funktion kan innebära att teknisk information behandlas oberoende av din appbutik eller enhetsleverantör enligt deras egna integritetsvillkor. Denna policy reglerar inte dessa oberoende tjänster.
 
+Webbplatsen för integritet och support tillhandahålls via GitHub Pages. GitHub loggar besökares IP-adresser av säkerhetsskäl; se [GitHubs integritetspolicy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
 ### 6. Export och radering av din information
 
 Med HUSH kan du exportera registreringar av avslutade episoder till en fil för personligt bruk. Du bestämmer om och var filen ska sparas eller delas.
@@ -64,6 +67,8 @@ Med HUSH kan du exportera registreringar av avslutade episoder till en fil för 
 I avsnittet för datahantering kan du radera historiken över avslutade episoder eller alla sparade episoder. Radering av episoder innebär inte nödvändigtvis att profilinställningar raderas, eftersom dessa lagras separat från episodhistoriken.
 
 Om du tar bort Appen från din enhet tas dess lokala appdata i regel bort. Tidigare exporterade filer och säkerhetskopior av enheten kan finnas kvar utanför Appen och måste hanteras med den aktuella enhetens eller tjänstens funktioner.
+
+Episodregistreringar sparas lokalt tills du raderar dem. Lokala återställningskopior som skapas vid uppgradering eller återställning av databasen kan tillfälligt innehålla tidigare registreringar tills Appen har verifierat databasen och säkert kan ta bort kopiorna. Tekniska kvittenser för Watch-kommandon och cachad status lagras separat och kan finnas kvar efter radering av episoder. Radering av dagboken innebär inte nödvändigtvis att dessa tekniska uppgifter, exporterade filer eller säkerhetskopior raderas.
 
 ### 7. Informationssäkerhet
 
@@ -92,3 +97,5 @@ Kontakta utvecklaren om du har frågor om denna policy eller HUSH:
 **Kontakt:** privacy_policy.ios@proton.me.
 
 **Teknisk support:** [GitHub Issues](https://github.com/veronikakudlai/hush-public/issues). Ärendena är offentliga: publicera inte hälsouppgifter, personliga anteckningar eller annan privat information där. Använd e-postadressen ovan för konfidentiella frågor.
+
+Om du kontaktar utvecklaren via e-post tas din e-postadress och ditt meddelande emot och används för att svara på din förfrågan. Du kan även använda adressen för integritetsrelaterade begäranden. Undvik att skicka hälsouppgifter eller annan känslig information om det inte är nödvändigt.

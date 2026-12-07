@@ -8,7 +8,8 @@ permalink: /privacy/nl/
 # Privacybeleid van HUSH
 
 **Ingangsdatum:** 30 oktober 2026  
-**Contact voor privacyvragen:** privacy_policy.ios@proton.me
+**Contact voor privacyvragen:** privacy_policy.ios@proton.me  
+**Laatst bijgewerkt: 7 december 2026**
 
 ### 1. Inleiding
 
@@ -37,7 +38,7 @@ HUSH is niet bedoeld voor het opslaan van identiteitsdocumenten, betaalgegevens 
 
 In de huidige versie van HUSH worden uw gegevens en voorkeuren lokaal op uw apparaat opgeslagen. Om deze functies te gebruiken hoeft u geen HUSH-account aan te maken of uw gegevens naar een door de ontwikkelaar beheerde server te sturen.
 
-Het gebruik van de App geeft de ontwikkelaar op zichzelf geen toegang op afstand tot uw persoonlijke gegevens. Informatie die in HUSH is opgeslagen, is via de App toegankelijk op het apparaat waarop deze is aangemaakt.
+Het gebruik van de App geeft de ontwikkelaar op zichzelf geen toegang op afstand tot uw persoonlijke gegevens. Uw dagboek en profiel blijven op de iPhone. Als u een gekoppelde Apple Watch gebruikt, wisselt de App via Apple's WatchConnectivity beperkte informatie over de actieve episode (identificatiecode en begintijd), de status van de oefening, de haptische instelling en bedieningsopdrachten (waaronder de gekozen afloop van de episode) uit. Het horloge kan deze status en openstaande opdrachten lokaal bewaren; het volledige dagboek en profiel worden niet met het horloge gesynchroniseerd. Als liveactiviteiten zijn ingeschakeld, worden de identificatiecode en begintijd van de actieve episode en de taal aan ActivityKit op het apparaat doorgegeven. De aanwezigheid en duur van een actieve episode kunnen zichtbaar zijn in de systeeminterface, waaronder het toegangsscherm. U kunt liveactiviteiten uitschakelen in de systeeminstellingen.
 
 De veiligheid en beschikbaarheid van lokaal opgeslagen informatie zijn ook afhankelijk van uw apparaat en de instellingen van het besturingssysteem. Als apparaatback-ups zijn ingeschakeld, kunnen App-gegevens worden opgenomen in back-ups die door uw gekozen aanbieder worden beheerd. Voor dergelijke back-ups gelden de voorwaarden van die aanbieder en uw apparaatinstellingen.
 
@@ -57,6 +58,8 @@ Als u ervoor kiest een bestand te exporteren of te delen met een andere persoon,
 
 Bij installatie, updates van de App en het functioneren van het mobiele platform kan technische informatie onafhankelijk worden verwerkt door uw appwinkel of aanbieder van het apparaat, overeenkomstig hun eigen privacyvoorwaarden. Dit beleid is niet van toepassing op die onafhankelijke diensten.
 
+De website voor privacy en ondersteuning wordt gehost op GitHub Pages. GitHub registreert IP-adressen van bezoekers voor beveiligingsdoeleinden; zie de [privacyverklaring van GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
 ### 6. Uw informatie exporteren en verwijderen
 
 Met HUSH kunt u gegevens van afgeronde episodes exporteren naar een bestand voor persoonlijk gebruik. U bepaalt of en waar u dat bestand opslaat of deelt.
@@ -64,6 +67,8 @@ Met HUSH kunt u gegevens van afgeronde episodes exporteren naar een bestand voor
 In het gedeelte voor gegevensbeheer kunt u de geschiedenis van afgeronde episodes of alle opgeslagen episodes verwijderen. Het verwijderen van episodes betekent niet noodzakelijk dat ook profielvoorkeuren worden verwijderd; deze worden afzonderlijk van de episodegeschiedenis opgeslagen.
 
 Als u de App van uw apparaat verwijdert, worden de lokale appgegevens doorgaans verwijderd. Eerder geëxporteerde bestanden en apparaatback-ups kunnen buiten de App blijven bestaan en moeten worden beheerd met de daarvoor bestemde functies van het apparaat of de dienst.
+
+Episodegegevens worden lokaal bewaard totdat u ze verwijdert. Lokale herstelkopieën die bij database-upgrades of herstel worden gemaakt, kunnen tijdelijk eerdere gegevens bevatten totdat de App de database heeft gecontroleerd en de kopieën veilig kan verwijderen. Technische ontvangstbevestigingen van Watch-opdrachten en de gecachte status worden apart bewaard en kunnen na verwijdering van episodes blijven bestaan. Het verwijderen van het dagboek wist niet noodzakelijk deze technische gegevens, geëxporteerde bestanden of apparaatback-ups.
 
 ### 7. Informatie beveiligen
 
@@ -92,3 +97,5 @@ Neem voor vragen over dit beleid of HUSH contact op met de ontwikkelaar:
 **Contact:** privacy_policy.ios@proton.me.
 
 **Technische ondersteuning:** [GitHub Issues](https://github.com/veronikakudlai/hush-public/issues). Issues zijn openbaar: plaats er geen gezondheidsgegevens, persoonlijke notities of andere privé-informatie. Gebruik het bovenstaande e-mailadres voor vertrouwelijke vragen.
+
+Als u per e-mail contact opneemt met de ontwikkelaar, worden uw e-mailadres en bericht ontvangen en gebruikt om uw vraag te beantwoorden. U kunt dit adres ook gebruiken voor privacyverzoeken. Stuur geen gezondheidsgegevens of andere gevoelige informatie tenzij dit noodzakelijk is.

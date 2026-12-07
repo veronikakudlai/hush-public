@@ -8,7 +8,8 @@ permalink: /privacy/en/
 # HUSH Privacy Policy
 
 **Effective date:** 30 October 2026  
-**Privacy contact:** privacy_policy.ios@proton.me
+**Privacy contact:** privacy_policy.ios@proton.me  
+**Last updated: 7 December 2026**
 
 ### 1. Introduction
 
@@ -37,7 +38,7 @@ HUSH is not intended for storing identity documents, payment details, or unrelat
 
 In the current version of HUSH, your entries and preferences are stored locally on your device. You do not need to create a HUSH account or send your entries to a developer-operated server to use these features.
 
-Using the App does not, by itself, give the developer remote access to your personal records. Information saved in HUSH is accessed through the App on the device where it was created.
+Using the App does not, by itself, give the developer remote access to your personal records. Your diary and profile remain on the iPhone. If you use the paired Apple Watch, the App exchanges limited active-episode identifiers and start times, practice status, the haptics setting and control commands (including the selected episode outcome) through Apple's WatchConnectivity. The Watch may cache that state and pending commands locally; the full diary and profile are not synchronized to it. When Live Activities are enabled, the active episode identifier, start time and language are provided to ActivityKit on the device. The presence and duration of an active episode may be visible on system surfaces, including the Lock Screen. You can disable Live Activities in system settings.
 
 The security and availability of locally stored information also depend on your device and operating-system settings. If device backup is enabled, App data may be included in backups handled by your chosen provider. Such backups are subject to that provider’s terms and your device settings.
 
@@ -57,6 +58,8 @@ If you choose to export or share a file with another person, application, or clo
 
 App installation, updates, and operation of the mobile platform may involve technical information processed independently by your app marketplace or device provider under its own privacy terms. This Policy does not govern those independent services.
 
+The privacy and support website is hosted on GitHub Pages. GitHub logs visitors' IP addresses for security purposes; see the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
 ### 6. Exporting and deleting your information
 
 HUSH allows you to export completed episode records into a file for your personal use. You decide whether and where to save or share that file.
@@ -64,6 +67,8 @@ HUSH allows you to export completed episode records into a file for your persona
 The data management section allows you to delete completed episode history or all saved episodes. Deleting episodes does not necessarily delete profile preferences, which are stored separately from episode history.
 
 Deleting the App from your device will generally remove its local app data. Previously exported files and device backups may remain outside the App and must be managed using the applicable device or service controls.
+
+Episode records are retained locally until you delete them. Local recovery copies created for database upgrades or recovery may temporarily retain earlier records until the App verifies the database and can safely remove those copies. Technical Watch command receipts and cached state are stored separately and may remain after episode deletion. Deleting the diary does not necessarily erase those technical records, exports or device backups.
 
 ### 7. Keeping information secure
 
@@ -92,3 +97,5 @@ For questions about this Policy or HUSH, please contact the developer:
 **Contact:** privacy_policy.ios@proton.me.
 
 **Technical support:** [GitHub Issues](https://github.com/veronikakudlai/hush-public/issues). Issues are public: do not post health records, personal notes or other private information. Use the email above for confidential inquiries.
+
+If you contact the developer by email, your email address and message are received and used to respond to your inquiry. You may also use this address for privacy requests. Avoid sending health records or other sensitive information unless necessary.
