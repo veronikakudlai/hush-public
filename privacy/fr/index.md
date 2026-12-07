@@ -34,6 +34,8 @@ Certaines de ces informations peuvent concerner votre santé. Elles servent à a
 
 HUSH n’est pas destiné à conserver des pièces d’identité, des coordonnées de paiement ou des informations sensibles sans rapport avec son usage. Nous vous recommandons de ne pas saisir de telles informations dans les champs de texte libre.
 
+Pour gérer les enregistrements, l’Application conserve aussi des identifiants locaux, des horodatages et le fuseau horaire d’origine de l’épisode. Si vous activez le suivi du cycle et sélectionnez le cycle menstruel comme facteur, ce choix est conservé avec l’épisode. Le nombre de jours d’utilisation et les dates pertinentes sont conservés localement pour programmer les demandes facultatives d’évaluation dans l’App Store, sans utiliser les données de santé.
+
 ### 3. Lieu de conservation de vos informations
 
 Dans la version actuelle de HUSH, vos saisies et préférences sont conservées localement sur votre appareil. Vous n’avez pas besoin de créer un compte HUSH ni d’envoyer vos saisies à un serveur exploité par le développeur pour utiliser ces fonctions.

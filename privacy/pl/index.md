@@ -34,6 +34,8 @@ Niektóre z tych informacji mogą dotyczyć Twojego zdrowia. Są one wykorzystyw
 
 HUSH nie jest przeznaczona do przechowywania dokumentów tożsamości, danych płatniczych ani informacji wrażliwych niezwiązanych z jej przeznaczeniem. Zalecamy niewprowadzanie takich informacji w polach tekstowych umożliwiających dowolny wpis.
 
+W celu zarządzania zapisami Aplikacja przechowuje także lokalne identyfikatory, znaczniki czasu i pierwotną strefę czasową epizodu. Jeśli włączysz śledzenie cyklu i wybierzesz cykl menstruacyjny jako czynnik, wybór ten zostanie zapisany wraz z epizodem. Liczba dni korzystania i odpowiednie daty są przechowywane lokalnie w celu planowania opcjonalnych próśb o ocenę w App Store, bez wykorzystywania danych o zdrowiu.
+
 ### 3. Gdzie przechowywane są Twoje informacje
 
 W aktualnej wersji HUSH wprowadzone przez Ciebie dane i preferencje są przechowywane lokalnie na Twoim urządzeniu. Aby korzystać z tych funkcji, nie musisz tworzyć konta HUSH ani przesyłać swoich zapisów na serwer zarządzany przez dewelopera.

@@ -34,6 +34,8 @@ Een deel van deze informatie kan betrekking hebben op uw gezondheid. De informat
 
 HUSH is niet bedoeld voor het opslaan van identiteitsdocumenten, betaalgegevens of niet-gerelateerde gevoelige informatie. Wij raden u aan dergelijke gegevens niet in vrije tekstvelden in te voeren.
 
+Voor gegevensbeheer slaat de App ook lokale identificatiecodes, tijdstempels en de oorspronkelijke tijdzone van de episode op. Als u het bijhouden van de cyclus inschakelt en de menstruatiecyclus als factor selecteert, wordt die keuze bij de episode opgeslagen. Het aantal gebruiksdagen en relevante datums worden lokaal bijgehouden om optionele beoordelingsverzoeken in de App Store te plannen, zonder gezondheidsgegevens te gebruiken.
+
 ### 3. Waar uw informatie wordt opgeslagen
 
 In de huidige versie van HUSH worden uw gegevens en voorkeuren lokaal op uw apparaat opgeslagen. Om deze functies te gebruiken hoeft u geen HUSH-account aan te maken of uw gegevens naar een door de ontwikkelaar beheerde server te sturen.

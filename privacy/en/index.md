@@ -34,6 +34,8 @@ Some of this information may relate to your health. It is used to display your r
 
 HUSH is not intended for storing identity documents, payment details, or unrelated sensitive information. We recommend that you do not enter such details into free-text fields.
 
+For record management, the App also stores local identifiers, timestamps and the episode's original time zone. If you enable cycle tracking and select the menstrual-cycle factor, that choice is saved with the episode. A local count of usage days and relevant dates is used to schedule optional App Store rating prompts, without using health records.
+
 ### 3. Where your information is stored
 
 In the current version of HUSH, your entries and preferences are stored locally on your device. You do not need to create a HUSH account or send your entries to a developer-operated server to use these features.

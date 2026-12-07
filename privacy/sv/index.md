@@ -34,6 +34,8 @@ En del av informationen kan avse din hälsa. Den används för att visa dina reg
 
 HUSH är inte avsedd för lagring av identitetshandlingar, betalningsuppgifter eller orelaterad känslig information. Vi rekommenderar att du inte anger sådana uppgifter i fritextfält.
 
+För att hantera registreringarna sparar Appen även lokala identifierare, tidsstämplar och episodens ursprungliga tidszon. Om du aktiverar cykelregistrering och väljer menstruationscykeln som faktor sparas det valet tillsammans med episoden. Antalet användningsdagar och relevanta datum sparas lokalt för att planera frivilliga betygsförfrågningar i App Store, utan att använda hälsouppgifter.
+
 ### 3. Var din information lagras
 
 I den aktuella versionen av HUSH lagras dina registreringar och inställningar lokalt på din enhet. Du behöver inte skapa ett HUSH-konto eller skicka dina registreringar till en server som drivs av utvecklaren för att använda dessa funktioner.
