@@ -8,7 +8,8 @@ permalink: /privacy/id/
 # Kebijakan Privasi HUSH
 
 **Tanggal berlaku:** 30 Oktober 2026  
-**Kontak terkait privasi:** privacy_policy.ios@proton.me
+**Kontak terkait privasi:** privacy_policy.ios@proton.me  
+**Terakhir diperbarui: 7 Desember 2026**
 
 ### 1. Pendahuluan
 
@@ -37,7 +38,7 @@ HUSH tidak ditujukan untuk menyimpan dokumen identitas, informasi pembayaran, at
 
 Pada versi HUSH saat ini, catatan dan preferensi Anda disimpan secara lokal di perangkat. Anda tidak perlu membuat akun HUSH atau mengirim catatan ke server yang dikelola pengembang untuk menggunakan fitur tersebut.
 
-Menggunakan Aplikasi tidak serta-merta memberikan akses jarak jauh kepada pengembang terhadap catatan pribadi Anda. Informasi yang disimpan di HUSH diakses melalui Aplikasi pada perangkat tempat informasi tersebut dibuat.
+Menggunakan Aplikasi tidak serta-merta memberikan akses jarak jauh kepada pengembang terhadap catatan pribadi Anda. Buku harian dan profil Anda tetap berada di iPhone. Jika Anda menggunakan Apple Watch yang dipasangkan, Aplikasi bertukar informasi terbatas mengenai episode aktif (pengenal dan waktu mulai), status latihan, pengaturan haptik, serta perintah kontrol (termasuk hasil episode yang dipilih) melalui WatchConnectivity milik Apple. Jam dapat menyimpan status tersebut dan perintah tertunda secara lokal; seluruh buku harian dan profil tidak disinkronkan ke jam. Jika Aktivitas Langsung (Live Activities) diaktifkan, pengenal dan waktu mulai episode aktif serta bahasa diberikan ke ActivityKit pada perangkat. Keberadaan dan durasi episode aktif dapat terlihat pada antarmuka sistem, termasuk layar terkunci. Anda dapat menonaktifkan Aktivitas Langsung melalui pengaturan sistem.
 
 Keamanan dan ketersediaan informasi yang disimpan secara lokal juga bergantung pada perangkat dan pengaturan sistem operasi. Jika pencadangan perangkat diaktifkan, data Aplikasi dapat disertakan dalam cadangan yang dikelola penyedia layanan pilihan Anda. Cadangan tersebut tunduk pada ketentuan penyedia dan pengaturan perangkat Anda.
 
@@ -57,6 +58,8 @@ Jika Anda memilih mengekspor atau membagikan berkas kepada orang lain, aplikasi,
 
 Pemasangan dan pembaruan Aplikasi, serta pengoperasian platform seluler, dapat melibatkan pemrosesan informasi teknis secara terpisah oleh toko aplikasi atau penyedia perangkat berdasarkan kebijakan privasi mereka sendiri. Kebijakan ini tidak mengatur layanan independen tersebut.
 
+Situs web privasi dan dukungan dihosting di GitHub Pages. GitHub mencatat alamat IP pengunjung untuk tujuan keamanan; lihat [Pernyataan Privasi GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
 ### 6. Mengekspor dan menghapus informasi
 
 HUSH memungkinkan Anda mengekspor catatan episode yang telah selesai ke dalam berkas untuk penggunaan pribadi. Anda sendiri yang menentukan apakah dan di mana berkas tersebut akan disimpan atau dibagikan.
@@ -64,6 +67,8 @@ HUSH memungkinkan Anda mengekspor catatan episode yang telah selesai ke dalam be
 Di bagian pengelolaan data, Anda dapat menghapus riwayat episode yang telah selesai atau seluruh episode yang tersimpan. Menghapus episode tidak selalu menghapus preferensi profil karena preferensi disimpan terpisah dari riwayat episode.
 
 Menghapus instalasi Aplikasi dari perangkat biasanya juga menghapus data lokal Aplikasi. Namun, berkas yang pernah diekspor dan cadangan perangkat dapat tetap tersimpan di luar Aplikasi dan perlu dikelola melalui pengaturan perangkat atau layanan terkait.
+
+Catatan episode disimpan secara lokal hingga Anda menghapusnya. Salinan pemulihan lokal yang dibuat untuk peningkatan atau pemulihan basis data dapat menyimpan sementara catatan sebelumnya hingga Aplikasi memverifikasi basis data dan dapat menghapus salinan tersebut dengan aman. Catatan konfirmasi teknis perintah Watch dan status yang disimpan dalam cache disimpan secara terpisah dan dapat tetap ada setelah episode dihapus. Menghapus buku harian tidak selalu menghapus catatan teknis ini, berkas yang diekspor, atau cadangan perangkat.
 
 ### 7. Menjaga keamanan informasi
 
@@ -92,3 +97,5 @@ Untuk pertanyaan mengenai Kebijakan ini atau HUSH, silakan hubungi pengembang:
 **Kontak:** privacy_policy.ios@proton.me.
 
 **Dukungan teknis:** [GitHub Issues](https://github.com/veronikakudlai/hush-public/issues). Laporan bersifat publik: jangan kirim data kesehatan atau informasi pribadi. Untuk pertanyaan rahasia, gunakan email di atas.
+
+Jika Anda menghubungi pengembang melalui email, alamat email dan pesan Anda diterima dan digunakan untuk menjawab pertanyaan Anda. Anda juga dapat menggunakan alamat ini untuk permintaan terkait privasi. Hindari mengirim catatan kesehatan atau informasi sensitif lainnya kecuali diperlukan.

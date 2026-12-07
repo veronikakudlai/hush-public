@@ -8,7 +8,8 @@ permalink: /privacy/vi/
 # Chính sách quyền riêng tư của HUSH
 
 **Ngày có hiệu lực:** 30 tháng 10 năm 2026  
-**Liên hệ về quyền riêng tư:** privacy_policy.ios@proton.me
+**Liên hệ về quyền riêng tư:** privacy_policy.ios@proton.me  
+**Cập nhật lần cuối: 7 tháng 12 năm 2026**
 
 ### 1. Giới thiệu
 
@@ -37,7 +38,7 @@ HUSH không được thiết kế để lưu trữ giấy tờ tùy thân, thôn
 
 Trong phiên bản hiện tại của HUSH, các bản ghi và tùy chọn của bạn được lưu trữ cục bộ trên thiết bị của bạn. Bạn không cần tạo tài khoản HUSH hoặc gửi các bản ghi tới máy chủ do nhà phát triển vận hành để sử dụng các chức năng này.
 
-Chỉ riêng việc sử dụng Ứng dụng không cấp cho nhà phát triển quyền truy cập từ xa vào các bản ghi cá nhân của bạn. Thông tin lưu trong HUSH được truy cập thông qua Ứng dụng trên thiết bị nơi thông tin đó được tạo.
+Chỉ riêng việc sử dụng Ứng dụng không cấp cho nhà phát triển quyền truy cập từ xa vào các bản ghi cá nhân của bạn. Nhật ký và hồ sơ của bạn vẫn được lưu trên iPhone. Nếu bạn sử dụng Apple Watch đã ghép đôi, Ứng dụng trao đổi thông tin giới hạn về đợt đau đang diễn ra (mã định danh và thời điểm bắt đầu), trạng thái bài tập, cài đặt phản hồi xúc giác và lệnh điều khiển (bao gồm kết quả đợt đau mà bạn chọn) thông qua WatchConnectivity của Apple. Đồng hồ có thể lưu cục bộ trạng thái này và các lệnh đang chờ; toàn bộ nhật ký và hồ sơ không được đồng bộ hóa với đồng hồ. Khi Hoạt động trực tiếp (Live Activities) được bật, mã định danh, thời điểm bắt đầu của đợt đau đang diễn ra và ngôn ngữ được cung cấp cho ActivityKit trên thiết bị. Việc có một đợt đau đang diễn ra và thời lượng của đợt đau có thể hiển thị trên giao diện hệ thống, bao gồm màn hình khóa. Bạn có thể tắt Hoạt động trực tiếp trong cài đặt hệ thống.
 
 Tính bảo mật và khả năng truy cập thông tin lưu trữ cục bộ cũng phụ thuộc vào thiết bị và cài đặt hệ điều hành của bạn. Nếu tính năng sao lưu thiết bị được bật, dữ liệu của Ứng dụng có thể được đưa vào các bản sao lưu do nhà cung cấp mà bạn chọn quản lý. Các bản sao lưu đó chịu sự điều chỉnh của các điều khoản của nhà cung cấp và cài đặt thiết bị của bạn.
 
@@ -57,6 +58,8 @@ Nếu bạn chọn xuất hoặc chia sẻ tệp với người khác, ứng d�
 
 Việc cài đặt, cập nhật Ứng dụng và vận hành nền tảng di động có thể liên quan đến thông tin kỹ thuật do cửa hàng ứng dụng hoặc nhà cung cấp thiết bị của bạn xử lý độc lập theo các điều khoản riêng về quyền riêng tư của họ. Chính sách này không điều chỉnh các dịch vụ độc lập đó.
 
+Trang web về quyền riêng tư và hỗ trợ được lưu trữ trên GitHub Pages. GitHub ghi lại địa chỉ IP của khách truy cập vì mục đích bảo mật; xem [Tuyên bố quyền riêng tư của GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
 ### 6. Xuất và xóa thông tin của bạn
 
 HUSH cho phép bạn xuất các bản ghi về những đợt đau đã kết thúc thành tệp để sử dụng cho mục đích cá nhân. Bạn quyết định có lưu hoặc chia sẻ tệp hay không và lưu hoặc chia sẻ ở đâu.
@@ -64,6 +67,8 @@ HUSH cho phép bạn xuất các bản ghi về những đợt đau đã kết t
 Trong phần quản lý dữ liệu, bạn có thể xóa lịch sử các đợt đau đã kết thúc hoặc tất cả các đợt đau đã lưu. Việc xóa các đợt đau không nhất thiết xóa các tùy chọn hồ sơ, vì chúng được lưu riêng với lịch sử các đợt đau.
 
 Xóa Ứng dụng khỏi thiết bị thường sẽ xóa dữ liệu cục bộ của Ứng dụng. Các tệp đã xuất trước đây và bản sao lưu thiết bị có thể vẫn tồn tại bên ngoài Ứng dụng và cần được quản lý bằng các công cụ của thiết bị hoặc dịch vụ tương ứng.
+
+Các bản ghi đợt đau được lưu cục bộ cho đến khi bạn xóa chúng. Các bản sao phục hồi cục bộ được tạo khi nâng cấp hoặc khôi phục cơ sở dữ liệu có thể tạm thời giữ lại các bản ghi trước đó cho đến khi Ứng dụng xác minh cơ sở dữ liệu và có thể xóa các bản sao đó một cách an toàn. Bản ghi xác nhận kỹ thuật của các lệnh Watch và trạng thái được lưu trong bộ nhớ đệm được lưu riêng và có thể vẫn tồn tại sau khi xóa các đợt đau. Xóa nhật ký không nhất thiết xóa các bản ghi kỹ thuật này, tệp đã xuất hoặc bản sao lưu thiết bị.
 
 ### 7. Bảo mật thông tin
 
@@ -92,3 +97,5 @@ Nếu có câu hỏi về Chính sách này hoặc HUSH, vui lòng liên hệ v�
 **Liên hệ:** privacy_policy.ios@proton.me.
 
 **Hỗ trợ kỹ thuật:** [GitHub Issues](https://github.com/veronikakudlai/hush-public/issues). Các mục trao đổi trên Issues được công khai: không đăng hồ sơ sức khỏe, ghi chú cá nhân hoặc thông tin riêng tư khác. Hãy sử dụng địa chỉ email trên cho các câu hỏi cần bảo mật.
+
+Nếu bạn liên hệ với nhà phát triển qua email, địa chỉ email và nội dung thư của bạn sẽ được nhà phát triển tiếp nhận và sử dụng để trả lời yêu cầu. Bạn cũng có thể sử dụng địa chỉ này để gửi yêu cầu về quyền riêng tư. Tránh gửi hồ sơ sức khỏe hoặc thông tin nhạy cảm khác trừ khi cần thiết.

@@ -8,7 +8,8 @@ permalink: /privacy/de/
 # Datenschutzerklärung für HUSH
 
 **Gültig ab:** 30. Oktober 2026  
-**Kontakt für Datenschutzanfragen:** privacy_policy.ios@proton.me
+**Kontakt für Datenschutzanfragen:** privacy_policy.ios@proton.me  
+**Zuletzt aktualisiert: 7. Dezember 2026**
 
 ### 1. Allgemeines
 
@@ -37,7 +38,7 @@ HUSH ist nicht für die Speicherung von Ausweisdokumenten, Zahlungsinformationen
 
 In der aktuellen Version von HUSH werden Ihre Einträge und Einstellungen lokal auf Ihrem Gerät gespeichert. Sie müssen weder ein HUSH-Konto anlegen noch Ihre Angaben an einen vom Entwickler betriebenen Server senden, um diese Funktionen zu nutzen.
 
-Allein durch die Nutzung der App erhält der Entwickler keinen Fernzugriff auf Ihre persönlichen Aufzeichnungen. Die in HUSH gespeicherten Informationen sind über die App auf dem Gerät zugänglich, auf dem sie erstellt wurden.
+Allein durch die Nutzung der App erhält der Entwickler keinen Fernzugriff auf Ihre persönlichen Aufzeichnungen. Ihr Tagebuch und Profil verbleiben auf dem iPhone. Wenn Sie eine gekoppelte Apple Watch verwenden, tauscht die App über Apples WatchConnectivity begrenzte Informationen über die aktive Episode (Kennung und Startzeit), den Status der Übung, die Haptikeinstellung und Steuerbefehle (einschließlich des gewählten Ergebnisses der Episode) aus. Die Uhr kann diesen Status und ausstehende Befehle lokal zwischenspeichern; das vollständige Tagebuch und Profil werden nicht mit ihr synchronisiert. Wenn Live-Aktivitäten aktiviert sind, werden Kennung und Startzeit der aktiven Episode sowie die Sprache an ActivityKit auf dem Gerät übergeben. Das Vorliegen und die Dauer einer aktiven Episode können auf Systemoberflächen einschließlich des Sperrbildschirms sichtbar sein. Sie können Live-Aktivitäten in den Systemeinstellungen deaktivieren.
 
 Wie sicher und dauerhaft lokal gespeicherte Daten verfügbar sind, hängt auch von Ihrem Gerät und den Einstellungen des Betriebssystems ab. Wenn Sie eine Gerätesicherung aktiviert haben, können Daten der App in Sicherungen Ihres gewählten Anbieters enthalten sein. Für diese Sicherungen gelten die Bedingungen des jeweiligen Anbieters und Ihre Geräteeinstellungen.
 
@@ -57,6 +58,8 @@ Wenn Sie eine Datei selbst exportieren oder mit einer Person, einer anderen App 
 
 Bei der Installation und Aktualisierung der App sowie beim Betrieb der mobilen Plattform können technische Informationen unabhängig davon durch den App-Store-Betreiber oder Geräteanbieter nach dessen eigenen Datenschutzbestimmungen verarbeitet werden. Diese Datenschutzerklärung gilt nicht für solche eigenständigen Dienste.
 
+Die Datenschutz- und Support-Website wird über GitHub Pages bereitgestellt. GitHub protokolliert die IP-Adressen von Besuchern zu Sicherheitszwecken; siehe die [Datenschutzerklärung von GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
 ### 6. Daten exportieren und löschen
 
 Mit HUSH können Sie Aufzeichnungen über abgeschlossene Episoden für den persönlichen Gebrauch in eine Datei exportieren. Sie bestimmen selbst, ob und wo Sie diese Datei speichern oder weitergeben.
@@ -64,6 +67,8 @@ Mit HUSH können Sie Aufzeichnungen über abgeschlossene Episoden für den pers�
 Im Bereich zur Datenverwaltung können Sie den Verlauf abgeschlossener Episoden oder sämtliche gespeicherten Episoden löschen. Dabei werden Profileinstellungen nicht zwingend entfernt, da diese getrennt vom Episodenverlauf gespeichert werden.
 
 Wenn Sie die App von Ihrem Gerät entfernen, werden in der Regel auch ihre lokalen App-Daten gelöscht. Bereits exportierte Dateien und Gerätesicherungen können jedoch außerhalb der App bestehen bleiben. Nutzen Sie die entsprechenden Einstellungen Ihres Geräts oder Dienstes, um diese zu verwalten oder zu löschen.
+
+Episodenaufzeichnungen werden lokal aufbewahrt, bis Sie sie löschen. Lokale Wiederherstellungskopien, die bei Datenbankaktualisierungen oder zur Wiederherstellung erstellt werden, können frühere Aufzeichnungen vorübergehend enthalten, bis die App die Datenbank überprüft hat und diese Kopien sicher entfernen kann. Technische Bestätigungsprotokolle der Watch-Befehle und zwischengespeicherter Status werden getrennt gespeichert und können nach dem Löschen von Episoden bestehen bleiben. Das Löschen des Tagebuchs entfernt nicht zwangsläufig diese technischen Aufzeichnungen, exportierte Dateien oder Gerätesicherungen.
 
 ### 7. Schutz Ihrer Informationen
 
@@ -92,3 +97,5 @@ Bei Fragen zu dieser Datenschutzerklärung oder zu HUSH können Sie den Entwickl
 **Kontakt:** privacy_policy.ios@proton.me.
 
 **Technischer Support:** [GitHub Issues](https://github.com/veronikakudlai/hush-public/issues). Meldungen sind öffentlich: Bitte keine Gesundheitsdaten oder persönlichen Angaben veröffentlichen. Vertrauliche Anfragen bitte per E-Mail stellen.
+
+Wenn Sie den Entwickler per E-Mail kontaktieren, werden Ihre E-Mail-Adresse und Nachricht empfangen und zur Beantwortung Ihrer Anfrage verwendet. Sie können diese Adresse auch für Datenschutzanfragen nutzen. Senden Sie Gesundheitsaufzeichnungen oder andere sensible Informationen nur, wenn dies erforderlich ist.

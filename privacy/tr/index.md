@@ -8,7 +8,8 @@ permalink: /privacy/tr/
 # HUSH Gizlilik Politikası
 
 **Yürürlük tarihi:** 30 Ekim 2026  
-**Gizlilik konularında iletişim:** privacy_policy.ios@proton.me
+**Gizlilik konularında iletişim:** privacy_policy.ios@proton.me  
+**Son güncelleme: 7 Aralık 2026**
 
 ### 1. Giriş
 
@@ -37,7 +38,7 @@ HUSH; kimlik belgeleri, ödeme bilgileri veya uygulamanın amacıyla ilgisi olma
 
 HUSH'ın mevcut sürümünde girişleriniz ve tercihleriniz cihazınızda yerel olarak saklanır. Bu özellikleri kullanmak için HUSH hesabı oluşturmanız veya bilgilerinizi geliştiricinin işlettiği bir sunucuya göndermeniz gerekmez.
 
-Uygulamayı kullanmanız, geliştiriciye kişisel kayıtlarınıza uzaktan erişim hakkı vermez. HUSH içinde kaydedilen bilgilere, oluşturuldukları cihazdaki Uygulama üzerinden erişilir.
+Uygulamayı kullanmanız tek başına geliştiriciye kişisel kayıtlarınıza uzaktan erişim sağlamaz. Günlüğünüz ve profiliniz iPhone'da kalır. Eşleştirilmiş bir Apple Watch kullanırsanız Uygulama, Apple'ın WatchConnectivity özelliği üzerinden etkin atağa ilişkin sınırlı bilgileri (tanımlayıcı ve başlangıç zamanı), egzersizin durumunu, dokunsal geri bildirim ayarını ve kontrol komutlarını (seçilen atak sonucu dâhil) paylaşır ve alır. Saat bu durumu ve bekleyen komutları yerel olarak saklayabilir; günlüğün tamamı ve profil saatle eşzamanlanmaz. Canlı Etkinlikler etkinse, etkin atağın tanımlayıcısı, başlangıç zamanı ve dil cihazdaki ActivityKit'e iletilir. Etkin bir atağın varlığı ve süresi, kilit ekranı dâhil sistem arayüzlerinde görünebilir. Canlı Etkinlikleri sistem ayarlarından kapatabilirsiniz.
 
 Yerel bilgilerin güvenliği ve kullanılabilirliği, cihazınızın ve işletim sisteminizin ayarlarına da bağlıdır. Cihaz yedeklemesi açıksa Uygulama verileri, seçtiğiniz sağlayıcı tarafından yönetilen yedeklere dâhil edilebilir. Bu yedekler ilgili sağlayıcının koşullarına ve cihaz ayarlarınıza tabidir.
 
@@ -57,6 +58,8 @@ Bir dosyayı dışa aktarmayı veya başka bir kişi, uygulama ya da bulut hizme
 
 Uygulamanın yüklenmesi, güncellenmesi ve mobil platformun işletilmesi sırasında uygulama mağazası veya cihaz sağlayıcısı, kendi gizlilik koşulları çerçevesinde teknik bilgiler işleyebilir. Bu Politika söz konusu bağımsız hizmetleri kapsamaz.
 
+Gizlilik ve destek sitesi GitHub Pages üzerinde barındırılır. GitHub, güvenlik amacıyla ziyaretçilerin IP adreslerini kaydeder; [GitHub Gizlilik Bildirimi](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) belgesine bakın.
+
 ### 6. Bilgilerinizi dışa aktarma ve silme
 
 HUSH, tamamlanan atak kayıtlarınızı kişisel kullanımınız için bir dosyaya aktarmanıza olanak tanır. Dosyayı saklayıp saklamayacağınıza ve nerede saklayacağınıza veya paylaşacağınıza siz karar verirsiniz.
@@ -64,6 +67,8 @@ HUSH, tamamlanan atak kayıtlarınızı kişisel kullanımınız için bir dosya
 Veri yönetimi bölümünde tamamlanan atakların geçmişini veya kaydedilen tüm atakları silebilirsiniz. Atakları silmek, geçmişten ayrı saklanan profil tercihlerinizin de silindiği anlamına gelmez.
 
 Uygulamayı cihazınızdan silmek genellikle yerel uygulama verilerini de kaldırır. Önceden dışa aktarılmış dosyalar ve cihaz yedekleri Uygulamanın dışında kalabilir; bunları ilgili cihazın veya hizmetin denetimleriyle yönetmeniz gerekir.
+
+Atak kayıtları siz silene kadar yerel olarak saklanır. Veritabanı güncellemesi veya kurtarma işlemleri için oluşturulan yerel kurtarma kopyaları, Uygulama veritabanını doğrulayıp bu kopyaları güvenle kaldırabilene kadar önceki kayıtları geçici olarak içerebilir. Watch komutlarının teknik onay kayıtları ve önbelleğe alınan durum ayrı saklanır ve ataklar silindikten sonra kalabilir. Günlüğü silmek bu teknik kayıtların, dışa aktarılan dosyaların veya cihaz yedeklerinin de silinmesini zorunlu olarak sağlamaz.
 
 ### 7. Bilgilerinizin güvenliği
 
@@ -92,3 +97,5 @@ Bu Politika veya HUSH ile ilgili sorularınız için geliştiriciyle iletişime 
 **İletişim:** privacy_policy.ios@proton.me.
 
 **Teknik destek:** [GitHub Issues](https://github.com/veronikakudlai/hush-public/issues). GitHub Issues herkese açıktır; sağlık kayıtlarını, kişisel notları veya diğer özel bilgileri burada paylaşmayın. Gizli konular için yukarıdaki e-posta adresini kullanın.
+
+Geliştiriciyle e-posta yoluyla iletişime geçerseniz e-posta adresiniz ve mesajınız alınır ve talebinize yanıt vermek için kullanılır. Bu adresi gizlilik talepleriniz için de kullanabilirsiniz. Gerekli olmadıkça sağlık kayıtları veya diğer hassas bilgileri göndermeyin.

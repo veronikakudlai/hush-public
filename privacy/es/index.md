@@ -8,7 +8,8 @@ permalink: /privacy/es/
 # Política de privacidad de HUSH
 
 **Fecha de entrada en vigor:** 30 de octubre de 2026  
-**Contacto para consultas sobre privacidad:** privacy_policy.ios@proton.me
+**Contacto para consultas sobre privacidad:** privacy_policy.ios@proton.me  
+**Última actualización: 7 de diciembre de 2026**
 
 ### 1. Introducción
 
@@ -37,7 +38,7 @@ HUSH no está diseñada para guardar documentos de identidad, datos de pago ni o
 
 En la versión actual de HUSH, tus registros y preferencias se guardan localmente en tu dispositivo. No necesitas crear una cuenta de HUSH ni enviar tus datos a un servidor gestionado por quien desarrolla la aplicación para utilizar estas funciones.
 
-El simple hecho de usar la aplicación no concede al desarrollador acceso remoto a tus registros personales. La información guardada en HUSH se consulta a través de la aplicación en el dispositivo donde se creó.
+El simple hecho de usar la aplicación no concede al desarrollador acceso remoto a tus registros personales. Tu diario y perfil permanecen en el iPhone. Si utilizas un Apple Watch enlazado, la aplicación intercambia mediante WatchConnectivity de Apple información limitada sobre el episodio activo (identificador y hora de inicio), el estado de la práctica, el ajuste de respuesta háptica y órdenes de control (incluido el resultado elegido del episodio). El reloj puede guardar localmente ese estado y las órdenes pendientes; no se sincronizan con él el diario completo ni el perfil. Cuando están activadas las actividades en directo, el identificador y la hora de inicio del episodio activo y el idioma se proporcionan a ActivityKit en el dispositivo. La existencia y duración de un episodio activo pueden ser visibles en interfaces del sistema, incluida la pantalla de bloqueo. Puedes desactivar las actividades en directo en los ajustes del sistema.
 
 La seguridad y disponibilidad de los datos guardados localmente también dependen del dispositivo y de la configuración del sistema operativo. Si tienes activada una copia de seguridad del dispositivo, los datos de la aplicación pueden incluirse en las copias gestionadas por el proveedor que hayas elegido. Dichas copias están sujetas a sus condiciones y a la configuración de tu dispositivo.
 
@@ -57,6 +58,8 @@ Si decides exportar o compartir un archivo con otra persona, aplicación o servi
 
 La instalación y actualización de la aplicación, así como el funcionamiento de la plataforma móvil, pueden implicar el tratamiento independiente de información técnica por parte de la tienda de aplicaciones o del proveedor del dispositivo, de acuerdo con sus propias políticas de privacidad. Esta Política no regula esos servicios independientes.
 
+El sitio de privacidad y asistencia está alojado en GitHub Pages. GitHub registra las direcciones IP de los visitantes por motivos de seguridad; consulta la [Declaración de privacidad de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
 ### 6. Exportación y eliminación de información
 
 HUSH te permite exportar a un archivo los registros de episodios finalizados para uso personal. Tú decides si quieres guardarlo o compartirlo, y dónde hacerlo.
@@ -64,6 +67,8 @@ HUSH te permite exportar a un archivo los registros de episodios finalizados par
 En la sección de gestión de datos puedes eliminar el historial de episodios finalizados o todos los episodios guardados. La eliminación de episodios no implica necesariamente eliminar las preferencias del perfil, que se almacenan por separado.
 
 Al desinstalar la aplicación del dispositivo, normalmente también se eliminan sus datos locales. Sin embargo, los archivos exportados anteriormente y las copias de seguridad del dispositivo pueden conservarse fuera de la aplicación y deben gestionarse mediante los controles del dispositivo o servicio correspondiente.
+
+Los registros de episodios se conservan localmente hasta que los eliminas. Las copias locales de recuperación creadas para actualizar o recuperar la base de datos pueden conservar temporalmente registros anteriores hasta que la aplicación verifique la base de datos y pueda eliminar esas copias de forma segura. Las confirmaciones técnicas de órdenes del Watch y el estado en caché se guardan por separado y pueden permanecer tras eliminar los episodios. Eliminar el diario no borra necesariamente esos registros técnicos, los archivos exportados ni las copias de seguridad del dispositivo.
 
 ### 7. Seguridad de la información
 
@@ -92,3 +97,5 @@ Si tienes preguntas sobre esta Política o HUSH, puedes contactar con el desarro
 **Contacto:** privacy_policy.ios@proton.me.
 
 **Asistencia técnica:** [GitHub Issues](https://github.com/veronikakudlai/hush-public/issues). Las incidencias son públicas: no publiques datos de salud ni información personal. Para consultas privadas, utiliza el correo indicado.
+
+Si contactas con el desarrollador por correo electrónico, este recibe tu dirección y tu mensaje y los utiliza para responder a tu consulta. También puedes utilizar esa dirección para solicitudes de privacidad. Evita enviar registros de salud u otra información sensible salvo que sea necesario.
