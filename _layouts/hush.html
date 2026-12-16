@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>{{ page.title | default: 'HUSH' | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/privacy.css' | relative_url }}">
+</head>
+<body>
+  <div class="page">
+    <header class="mast">
+      <a class="brand" href="{{ '/' | relative_url }}">HUSH</a>
+      <a class="project" href="https://github.com/veronikakudlai/hush-public">veronikakudlai/hush-public</a>
+    </header>
+    <main>
+      {{ content }}
+    </main>
+  </div>
+</body>
+</html>

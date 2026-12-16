@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: hush
 title: "Πολιτική απορρήτου HUSH"
 lang: el
 permalink: /privacy/el/

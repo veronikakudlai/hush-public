@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: hush
 title: "HUSH 隐私政策"
 lang: zh-Hans
 permalink: /privacy/zh-Hans/

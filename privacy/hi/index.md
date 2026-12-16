@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: hush
 title: "HUSH की गोपनीयता नीति"
 lang: hi
 permalink: /privacy/hi/

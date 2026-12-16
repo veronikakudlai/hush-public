@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: hush
 title: "HUSH 개인정보 처리방침"
 lang: ko
 permalink: /privacy/ko/

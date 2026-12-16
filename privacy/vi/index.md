@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: hush
 title: "Chính sách quyền riêng tư của HUSH"
 lang: vi
 permalink: /privacy/vi/

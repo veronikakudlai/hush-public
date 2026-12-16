@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: hush
 title: "Integritetspolicy för HUSH"
 lang: sv
 permalink: /privacy/sv/
