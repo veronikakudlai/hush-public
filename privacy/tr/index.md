@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: hush
 title: "HUSH Gizlilik Politikası"
 lang: tr
 permalink: /privacy/tr/

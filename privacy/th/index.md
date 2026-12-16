@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: hush
 title: "นโยบายความเป็นส่วนตัวของ HUSH"
 lang: th
 permalink: /privacy/th/

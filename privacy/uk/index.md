@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: hush
 title: "Політика конфіденційності HUSH"
 lang: uk
 permalink: /privacy/uk/
