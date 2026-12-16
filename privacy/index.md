@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: hush
 title: "Политика конфиденциальности HUSH"
 lang: ru
 permalink: /privacy/

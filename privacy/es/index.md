@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: hush
 title: "Política de privacidad de HUSH"
 lang: es
 permalink: /privacy/es/

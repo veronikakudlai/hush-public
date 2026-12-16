@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: hush
 title: "Kebijakan Privasi HUSH"
 lang: id
 permalink: /privacy/id/

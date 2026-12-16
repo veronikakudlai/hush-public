@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: hush
 title: HUSH — Privacy and Support
 permalink: /
 ---
